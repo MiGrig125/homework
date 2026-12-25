@@ -1,0 +1,55 @@
+.contact-info__phone {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 18px;
+	font-weight: 400;
+	font-size: 15px;
+	letter-spacing: 0.03em;
+	color: var(--main-color);
+	transition: color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+	.contact-info__phone:hover,
+	.contact-info__address:hover {
+		color: var(--accent-color);
+	}
+}
+
+/* если будешь использовать 
+	visibility: hidden;
+	opacity: 0;
+то этот блок перенеси в header, чтобы он не мешал потом footer */
+@media (width < 991px) {
+	.header__contact-phone {
+		display: none;
+	}
+}
+
+.contact-info__decor {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	background: var(--bg-2-color);
+}
+
+@media (width >= 1251px) {
+	.contact-info__decor {
+		width: 60px;
+		height: 60px;
+	}
+}
+
+.contact-info__address {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 18px;
+	font-weight: 400;
+	font-size: 15px;
+	letter-spacing: 0.03em;
+	color: var(--main-color);
+	transition: color var(--transition-time);
+}

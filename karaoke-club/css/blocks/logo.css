@@ -1,0 +1,6 @@
+@media (width < 1251px) {
+	.logo__img {
+		width: 162px;
+		height: 37px;
+	}
+}

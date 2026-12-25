@@ -1,0 +1,90 @@
+.header {
+	padding-block: 40px;
+}
+
+@media (width < 991px) {
+	.header {
+		padding-block: 19px;
+	}
+}
+
+.header__container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.header__logo {
+	flex-grow: 1;
+	margin-right: 20px;
+}
+
+.header__contact-info {
+	display: flex;
+	align-items: center;
+	/* min-width: 1250px max-width: 1920px */
+	gap: clamp(20px, -5.746rem + 8.96vw, 80px);
+	/* min-width: 1250px max-width: 1920px */
+	margin-right: clamp(24px, -19.605rem + 27.01vw, 205px);
+}
+
+@media (width < 1251px) {
+	.header__contact-decor {
+		width: 51px;
+		height: 51px;
+	}
+	.header__icon-phone {
+		width: 25px;
+		height: 25px;
+	}
+	.header__icon-geo {
+		width: 29px;
+		height: 29px;
+	}
+}
+
+@media (width < 991px) {
+	.burger--open .header__contact-address {
+		position: absolute;
+		left: 0;
+		top: 0;
+		bottom: 0;
+	}
+}
+
+@media (width < 481px) {
+	.header__contact-info {
+		margin-right: 30px;
+	}
+	.header__address-text {
+		display: none;
+	}
+}
+
+.header__actions {
+	display: flex;
+	align-items: center;
+	gap: 24px;
+}
+
+@media (width < 1251px) {
+	.header__link {
+		padding-top: 18px;
+		width: 150px;
+		height: 51px;
+	}
+
+	.header__button {
+		width: 150px;
+		height: 51px;
+	}
+}
+
+@media (width < 991px) {
+	.header__link,
+	.header__button {
+		/* visibility: hidden;
+		opacity: 0; */
+		display: none;
+	}
+}
